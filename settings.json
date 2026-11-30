@@ -29,11 +29,13 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 600,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "use /kit tools to obtain starter tools",
+        "use /sethome to set a home and /home to teleport to it",
+        "use /heal to heal yourself but remember, it has a cooldown",
+        "use /repair to repair the tool you have in your hand or /repair all to repair all in your inventory",
+        "use /ec to open ur enderchest you can also do /ec 1 2 or 3 to go to many other pages"
       ]
     },
     "chat-log": true,
